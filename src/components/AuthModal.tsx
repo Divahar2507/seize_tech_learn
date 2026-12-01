@@ -181,12 +181,11 @@ export const AuthModal: React.FC = () => {
     }
   };
 
-  // Instant 1-Click Login as Divahar (for local dev testing before Google Cloud origin finishes updating)
+  // Instant 1-Click Demo Login (for local dev & contributors testing without OAuth setup)
   const handleInstantLocalLogin = () => {
     loginLocally(
-      'Divahar',
-      'divaharp2004@gmail.com',
-      'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=256&q=80'
+      'Demo Learner',
+      'demo@seizelearn.local'
     );
     setOpenAuthModal(false);
   };
@@ -326,14 +325,14 @@ export const AuthModal: React.FC = () => {
               </span>
             </button>
 
-            {/* Quick 1-Click Sign-In for Immediate Local Testing */}
+            {/* Quick 1-Click Sign-In for Local Dev & Contributors */}
             <button
               onClick={handleInstantLocalLogin}
               className="w-full flex items-center justify-center gap-2 rounded-xl border border-violet-500/30 bg-violet-600/10 hover:bg-violet-600/20 py-2.5 px-4 text-xs font-semibold text-violet-300 transition"
-              title="Instant sign-in for development without waiting for Google origin propagation"
+              title="Instant local demo sign-in without OAuth configuration"
             >
               <UserCheck className="h-4 w-4 text-violet-400" />
-              <span>Sign In as Divahar (divaharp2004@gmail.com)</span>
+              <span>Continue as Demo Learner (Local Mode)</span>
             </button>
 
             {/* Google Origin Setup Helper Collapsible */}
